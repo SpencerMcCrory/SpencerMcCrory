@@ -49,7 +49,7 @@ Puzzle game built in C# with a custom map builder.
 - Users can create, save, and play their own puzzles offline  
 - Designed using OOP principles for clean interaction between puzzle components
 
-### [Cartly](https://github.com/SpencerMcCrory/Cartly-Back-End)
+### 👜 [Cartly](https://github.com/SpencerMcCrory/Cartly-Back-End)
 ASP.NET Clean Arcitecture e-commerce platform
 - Cleanly organized code of different application layers
 - AI chatbot recommendations based on user prompt
